@@ -121,5 +121,6 @@ High, потому что пользователь не может оформи�
 Воспроизводимость: 3 из 3
 У standard_user не воспроизводится.
 
-<img width="1274" height="667" alt="Снимок экрана 2026-11-01 в 22 47 43" src="https://github.com/user-attachments/assets/5583d255-7a65-4f85-9617-e6a000a7123b" />
+https://github.com/user-attachments/assets/2755f59f-547d-4748-942b-0f9dafa2e437
+
 
