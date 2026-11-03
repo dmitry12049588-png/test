@@ -68,7 +68,8 @@ High, потому что пользователь не может измени�
 Воспроизводимость: 3 из 3
 У standard_user не воспроизводится.
 
-<img width="1276" height="671" alt="Ошибок нет" src="https://github.com/user-attachments/assets/41041c7b-dea0-4edf-92c5-f8eb910c39f4" />
+[<img width="1276" height="671" alt="Ошибок нет" src="https://github.com/user-attachments/assets/41041c7b-dea0-4edf-92c5-f8eb910c39f4" />
+](https://github.com/user-attachments/assets/09de27a7-b636-4174-b68a-ce4e7e703f45)
 
 BUG-004
 Заголовок:
