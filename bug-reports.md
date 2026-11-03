@@ -43,7 +43,7 @@ High, потому что пользователь не может купить 
 Воспроизводимость: 3 из 3
 У standard_user не воспроизводится.
 
-
+https://github.com/dmitry12049588-png/test/issues/3
 
 
 BUG-003
