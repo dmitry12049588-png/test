@@ -1,10 +1,10 @@
-| ID | Заголовок | Severity | Priority |
-| :--- | :--- | :--- | :--- |
-| BUG-005 | Форма оформления заказа не заполняется | Critical | High |
-| BUG-002 | Лимит в 3 товара в корзине | Major | High |
-| BUG-003 | Remove не удаляет товар | Major | High |
-| BUG-001 | Одинаковые картинки у всех товаров | Major | Medium |
-| BUG-004 | Не работает сортировка | Minor | Low |
+| ID | Заголовок | Severity | Priority | Issues |
+| :--- | :--- | :--- | :--- | :--- |
+| BUG-005 | Форма оформления заказа не заполняется | Critical | High | [Ссылка](https://github.com/dmitry12049588-png/test/issues/6) |
+| BUG-002 | Лимит в 3 товара в корзине | Major | High | [Ссылка](https://github.com/dmitry12049588-png/test/issues/4) |
+| BUG-003 | Remove не удаляет товар | Major | High | [Ссылка](https://github.com/dmitry12049588-png/test/issues/5) |
+| BUG-001 | Одинаковые картинки у всех товаров | Major | Medium | — |
+| BUG-004 | Не работает сортировка | Minor | Low | — |
 
 У problem_user сломано в основном в корзине и оформлении заказа.
 В первую очередь я бы бросил все силы по исправлению BUG-005 из-за отсутствия возможности корректно заполнить форму для оформления заказа.
